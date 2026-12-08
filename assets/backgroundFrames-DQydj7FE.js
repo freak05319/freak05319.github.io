@@ -1,1 +1,0 @@
-const r=41.666666666666664,c=140,l=65e4;let a=-1/0;window.addEventListener("scroll",()=>{a=performance.now()},{passive:!0});function o(n,t){return!t||n-t>=r-.5&&n-a>=c}function s(n,t,e){return Math.min(e,1,Math.sqrt(l/(n*t)))}export{s as b,o as c};

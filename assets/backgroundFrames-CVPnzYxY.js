@@ -1,0 +1,1 @@
+function A(a,n,t=60){if(!n||t<=0)return!0;const r=1e3/(t+2);return a-n>=r}function o(a,n,t=1,r=65e4){const c=Math.max(1,a*n),i=Number.isFinite(t)&&t>0?t:1;return Math.min(i,1,Math.sqrt(r/c))}export{o as b,A as c};
